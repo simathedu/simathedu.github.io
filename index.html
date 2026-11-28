@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>SUNGIL 매일 과제 챌린지</title>
+<meta name="theme-color" content="#ffffff">
+<style>
+  html, body { margin: 0; height: 100%; background: #fff; }
+  iframe { position: fixed; inset: 0; width: 100%; height: 100%; border: 0; }
+</style>
+</head>
+<body>
+<!-- 아래 APP 주소만 우리 앱 주소(/exec로 끝나는 주소)로 바꾸면 돼요 -->
+<script>
+  var APP = "https://script.google.com/macros/s/AKfycbxcBhMNLAQMy8mjznh7nld-y374LEqAJYrTC38km7zbPAqcYOuA2rnyWkUAH1tNyo0r/exec";
+  var f = document.createElement("iframe");
+  f.src = APP + location.search;            /* 학부모 링크(?p=...)도 그대로 전달 */
+  f.allow = "camera; clipboard-write";
+  f.title = "SUNGIL 매일 과제 챌린지";
+  document.body.appendChild(f);
+</script>
+</body>
+</html>
